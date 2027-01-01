@@ -1,0 +1,35 @@
+{
+  "title": "Soft Unimodular Gravity",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "v1",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Ding, Ding",
+      "affiliation": "Department of Physics, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China; The HKUST Jockey Club Institute for Advanced Study, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China"
+    },
+    {
+      "name": "Fong, Ching",
+      "affiliation": "Department of Physics, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China; The HKUST Jockey Club Institute for Advanced Study, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China"
+    },
+    {
+      "name": "Wang, Yi",
+      "affiliation": "Department of Physics, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China; The HKUST Jockey Club Institute for Advanced Study, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China"
+    },
+    {
+      "name": "Zhang, Xingkai",
+      "affiliation": "Department of Physics, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China; The HKUST Jockey Club Institute for Advanced Study, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, P.R. China"
+    }
+  ],
+  "description": "We study a covariant metric theory of gravity that is a slight deformation of unimodular gravity (UG). Unlike standard UG, the deformed theory is an unrestricted metric theory with an arbitrary non-dynamical volume-form as background structure. We demonstrate how Einstein and unimodular gravity limits can be obtained. We show via Hamiltonian analysis that the full theory admits 3 physical degrees of freedom (DoFs) once constraints and gauge redundancies are properly accounted for. For perturbations around Minkowski or FLRW spacetimes, all three DoFs can be made healthy without fine-tuning. A useful feature of the theory (in light of DESI 2024) is that it allows for an evolving cosmological “constant” even in the absence of matter.",
+  "language": "eng",
+  "keywords": [
+    "unimodular gravity",
+    "Hamiltonian analysis",
+    "cosmological perturbations",
+    "gr-qc",
+    "hep-th",
+    "astro-ph.CO"
+  ]
+}
