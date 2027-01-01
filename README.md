@@ -2,11 +2,15 @@
 
 Ding Ding, Ching Fong, Yi Wang, Xingkai Zhang
 
-**[Read the preprint (PDF, 48 pages)](paper.pdf)**
+**[Read the preprint (PDF, 48 pages)](paper.pdf)** · [GitHub release v1](https://github.com/dud79/soft-unimodular-gravity/releases/tag/v1) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25864723)
 
 ## Abstract
 
 We study a covariant metric theory of gravity that is a slight deformation of unimodular gravity (UG). Unlike standard UG, the deformed theory is an unrestricted metric theory with an arbitrary non-dynamical volume-form as background structure. We demonstrate how Einstein and unimodular gravity limits can be obtained. We show via Hamiltonian analysis that the full theory admits 3 physical degrees of freedom (DoFs) once constraints and gauge redundancies are properly accounted for. For perturbations around Minkowski or FLRW spacetimes, all three DoFs can be made healthy without fine-tuning. A useful feature of the theory (in light of DESI 2024) is that it allows for an evolving cosmological “constant” even in the absence of matter.
+
+## Citation
+
+Ding Ding, Ching Fong, Yi Wang, and Xingkai Zhang (2027). *Soft Unimodular Gravity* (v1) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25864723](https://doi.org/10.5281/zenodo.25864723)
 
 ## Subjects
 
